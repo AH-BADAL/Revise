@@ -1,0 +1,54 @@
+*{
+  margin: 0px;
+  padding: 0px;
+}
+.navbar{
+  height: 50px;
+  background:skyblue;
+  display: flex;
+  font-family: sans-serif;
+}
+
+.navbar li{
+  margin-right: 30px;
+  text-align: center;
+}
+
+.navbar li:hover{
+  color: brown;
+}
+.navbar ul{
+  margin-top: 15px;
+  text-transform: uppercase;
+  display: flex;
+  list-style-type: none;
+}
+
+#main{
+  font-size: 30px;
+  margin-right: 500px;
+  margin-left: 70px;
+  margin-top: 5px;
+  font-family: 'Segoe UI', Tahoma,;
+  
+
+}
+
+iframe{
+  margin-top: 200px;
+ border-radius: 20px;
+ box-shadow: 20px blueviolet;
+ width: 100%;
+
+}
+
+input{
+  margin-top: 80px;
+}
+fieldset{
+  margin-bottom: 100px;
+}
+
+@media screen {
+  
+}
